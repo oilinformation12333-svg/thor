@@ -1,0 +1,6 @@
+{
+  "name": "Thor: God of Thunder - Nine Realms Odyssey",
+  "description": "An action-packed arcade runner and shooter game set across the Norse Mythological Realms where you play as Thor, Master of Mjolnir and Stormbreaker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
